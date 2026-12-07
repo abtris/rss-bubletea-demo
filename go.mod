@@ -8,7 +8,7 @@ require (
 	charm.land/glamour/v2 v2.1.0
 	github.com/JohannesKaufmann/html-to-markdown v1.6.0
 	github.com/charmbracelet/x/ansi v0.12.0
-	github.com/mmcdole/gofeed v1.6.0
+	github.com/mmcdole/gofeed v1.7.0
 )
 
 require (
