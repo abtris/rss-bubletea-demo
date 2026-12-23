@@ -3,9 +3,9 @@ package tui
 import (
 	"log"
 
-	md "github.com/JohannesKaufmann/html-to-markdown"
 	"charm.land/bubbles/v2/list"
-	"github.com/mmcdole/gofeed"
+	md "github.com/JohannesKaufmann/html-to-markdown"
+	"github.com/mmcdole/gofeed/v2"
 )
 
 type model struct {
