@@ -5,9 +5,9 @@ import (
 	"log"
 	"os"
 
-	"github.com/abtris/rss-bubbletea/tui"
 	tea "charm.land/bubbletea/v2"
-	"github.com/mmcdole/gofeed"
+	"github.com/abtris/rss-bubbletea/tui"
+	"github.com/mmcdole/gofeed/v2"
 )
 
 func main() {
